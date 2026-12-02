@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blobo — Play together</title>
+<meta name="description" content="免下載的派對遊戲，打開瀏覽器就能和朋友一起玩">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="site">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <header class="site-nav">
+    <a class="site-logo" href="#" aria-label="Blobo">Blobo<span class="logo-dot"></span></a>
+    <nav class="site-links" aria-label="網站導覽">
+      <a href="#contact">合作聯絡</a>
+      <div class="nav-menu">
+        <button type="button" aria-expanded="false">支援<i class="ph-fill ph-caret-down"></i></button>
+        <div class="nav-menu-panel" hidden>
+          <a href="#report">問題回報</a>
+          <a href="#privacy">隱私權政策</a>
+        </div>
+      </div>
+    </nav>
+    <div class="site-tools">
+      <div class="lang-select" data-open="false">
+        <button type="button" class="lang-trigger" aria-haspopup="listbox"><i class="ph-fill ph-globe-simple"></i><span class="lang-value">繁體中文</span><i class="ph-fill ph-caret-down lang-caret"></i></button>
+        <ul class="lang-menu" role="listbox" hidden>
+          <li role="option" data-active="true"><span>自動<small>跟隨瀏覽器</small></span><i class="ph-fill ph-check-circle"></i></li>
+          <li role="option"><span>繁體中文</span><i class="ph-fill ph-check-circle"></i></li>
+          <li role="option"><span>简体中文</span><i class="ph-fill ph-check-circle"></i></li>
+          <li role="option"><span>English</span><i class="ph-fill ph-check-circle"></i></li>
+          <li role="option"><span>日本語</span><i class="ph-fill ph-check-circle"></i></li>
+        </ul>
+      </div>
+      <a class="pill pill-sm pill-light hide-mobile" href="#play" data-roll>開始玩</a>
+      <button type="button" class="nav-toggle" aria-label="開啟選單"><span class="nav-bars"><i></i><i></i></span></button>
+    </div>
+  </header>
+
+  <h1 class="hero-title" aria-label="Play together">
+    <span class="hero-line" data-split>Play<span class="hero-slot"></span></span>
+    <span class="hero-line" data-split>together</span>
+  </h1>
+
+  <canvas class="hero-stage" aria-label="吉祥物毛球們擠在標題旁邊"></canvas>
+
+  <div class="hero-copy">
+    <p class="hero-sub">免下載的派對遊戲，打開瀏覽器就能和朋友一起玩</p>
+    <div class="hero-actions">
+      <a class="pill pill-light" href="#play" data-roll>建立派對</a>
+      <div class="join" data-open="false">
+        <button type="button" class="join-face" data-roll>輸入派對代碼</button>
+        <form class="join-field">
+          <input class="join-input" aria-label="輸入派對代碼" maxlength="4" autocomplete="off" spellcheck="false">
+          <span class="join-cells"><span class="join-cell"></span><span class="join-cell"></span><span class="join-cell"></span><span class="join-cell"></span></span>
+          <button type="submit" class="join-go" aria-label="加入派對" disabled><i class="ph-fill ph-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEVICES ============ -->
+<section class="sec sec-devices" id="devices">
+  <button type="button" class="scroll-hint"><span class="scroll-drip"><i></i><i></i><i></i></span>往下看</button>
+  <div class="devices-pin">
+    <div class="devices-copy">
+      <h2 class="sec-title" data-reveal>一場派對，每個螢幕</h2>
+      <p class="sec-lead">不同裝置，一樣玩在一起</p>
+      <p class="devices-places">
+        <span class="devices-place" data-step="0">在宿舍的筆電上</span>
+        <span class="devices-place" data-step="1">在通勤的手機上</span>
+        <span class="devices-place" data-step="2">在客廳的電視上</span>
+      </p>
+      <ol class="devices-steps">
+        <li class="devices-step" data-step="0"><i class="ph-fill ph-laptop"></i><span>電腦</span></li>
+        <li class="devices-step" data-step="1"><i class="ph-fill ph-device-mobile"></i><span>手機</span></li>
+        <li class="devices-step" data-step="2"><i class="ph-fill ph-television-simple"></i><span>電視<small>共用畫面</small></span></li>
+      </ol>
+    </div>
+
+    <div class="device" data-kind="desktop">
+      <div class="device-screen">
+        <!-- desktop -->
+        <div class="ui ui-desktop">
+          <div class="ui-head"><span class="ui-room">房間</span><span class="ui-code">K7Q2</span></div>
+          <div class="ui-teams">
+            <div class="ui-team"><span class="ui-team-name">A Team</span><div class="ui-tiles"><span class="ui-tile" data-blob="red"></span><span class="ui-tile" data-blob="yellow"></span></div></div>
+            <div class="ui-team"><span class="ui-team-name">B Team</span><div class="ui-tiles"><span class="ui-tile" data-blob="blue"></span><span class="ui-tile" data-blob="purple"></span></div></div>
+          </div>
+          <div class="ui-foot"><span class="ui-count">4 / 8 人</span><span class="ui-ready"><i class="ph-fill ph-check-circle"></i>準備好了</span></div>
+        </div>
+        <!-- mobile -->
+        <div class="ui ui-mobile">
+          <span class="ui-island"></span>
+          <div class="ui-head"><span class="ui-room">房間</span><span class="ui-code">K7Q2</span></div>
+          <div class="ui-me"><span class="ui-tile ui-tile-me" data-blob="red"></span><b>Momo</b><span class="ui-chip">A Team</span></div>
+          <div class="ui-mates"><span class="ui-tile" data-blob="yellow"></span><span class="ui-tile" data-blob="blue"></span><span class="ui-tile" data-blob="purple"></span></div>
+          <div class="ui-foot"><span class="ui-ready ui-ready-wide"><i class="ph-fill ph-check-circle"></i>準備好了</span><span class="ui-count">4 / 8 人</span></div>
+        </div>
+        <!-- tv -->
+        <div class="ui ui-tv">
+          <div class="ui-tv-side"><span class="ui-room">房間</span><span class="ui-code">K7Q2</span><span class="ui-join">輸入代碼加入</span><span class="ui-chip">4 / 8 人</span></div>
+          <div class="ui-teams">
+            <div class="ui-team"><span class="ui-team-name">A Team</span><div class="ui-tiles"><span class="ui-tile" data-blob="red"></span><span class="ui-tile" data-blob="yellow"></span></div></div>
+            <div class="ui-team"><span class="ui-team-name">B Team</span><div class="ui-tiles"><span class="ui-tile" data-blob="blue"></span><span class="ui-tile" data-blob="purple"></span></div></div>
+          </div>
+          <span class="ui-waiting"><span class="ui-dots"><i></i><i></i><i></i></span>等房主開始</span>
+        </div>
+      </div>
+      <div class="device-deck"></div>
+      <div class="device-stand"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GAMES ============ -->
+<section class="sec sec-party" id="games">
+  <div class="party-pin">
+    <header class="party-head">
+      <h2 class="sec-title" data-reveal>隊伍不解散，遊戲隨便換</h2>
+      <p class="sec-lead">同一場派對，遊玩直接一款接一款</p>
+    </header>
+    <div class="party-body">
+      <aside class="party-card" aria-label="派對">
+        <p class="party-card-code"><span>房間</span>K7Q2</p>
+        <ul class="party-members">
+          <li><span class="avatar" data-blob="red"></span><span class="party-name"><i class="ph-fill ph-crown-simple host"></i>Momo</span></li>
+          <li><span class="avatar" data-blob="yellow"></span><span class="party-name">Pipi<i class="ph-fill ph-check-circle ready"></i></span></li>
+          <li><span class="avatar" data-blob="blue"></span><span class="party-name">Lulu<i class="ph-fill ph-check-circle ready"></i></span></li>
+          <li><span class="avatar" data-blob="purple"></span><span class="party-name">Nini<i class="ph-fill ph-check-circle ready"></i></span></li>
+        </ul>
+        <span class="party-card-start"><i class="ph-fill ph-spinner-gap spin"></i> 準備中</span>
+      </aside>
+
+      <div class="party-games">
+        <article class="party-game" data-step="0">
+          <div class="party-cover" data-cover="0"></div>
+          <div class="party-info">
+            <h3 class="party-game-title"><span>彈跳大亂鬥</span><small lang="en">BounceBrawl</small></h3>
+            <p class="party-game-meta"><span class="tag tag-dark"><i class="ph-fill ph-user"></i>2–8 人</span><span class="tag">跑酷</span><span class="tag">搞笑</span></p>
+            <p class="party-game-blurb">在彈簧床賽道上互相撞飛，搶先跳上最高的平台！每回合地形都會變，越亂越好玩。</p>
+            <a class="pill pill-sm pill-red" href="#play"><i class="ph-fill ph-play"></i><span data-roll>開始玩</span></a>
+          </div>
+        </article>
+        <article class="party-game" data-step="1">
+          <div class="party-cover" data-cover="1"></div>
+          <div class="party-info">
+            <h3 class="party-game-title"><span>泡泡搶地盤</span><small lang="en">BubbleTurf</small></h3>
+            <p class="party-game-meta"><span class="tag tag-dark"><i class="ph-fill ph-user"></i>2–8 人</span><span class="tag">策略</span><span class="tag">競技</span></p>
+            <p class="party-game-blurb">吹出泡泡把地圖染成隊伍的顏色，戳破對手的泡泡搶回地盤。時間到，佔地最多的隊伍獲勝。</p>
+            <a class="pill pill-sm pill-red" href="#play"><i class="ph-fill ph-play"></i><span data-roll>開始玩</span></a>
+          </div>
+        </article>
+        <article class="party-game" data-step="2">
+          <div class="party-cover" data-cover="2"></div>
+          <div class="party-info">
+            <h3 class="party-game-title"><span>火箭接力</span><small lang="en">RocketRelay</small></h3>
+            <p class="party-game-meta"><span class="tag tag-dark"><i class="ph-fill ph-user"></i>4–8 人</span><span class="tag">合作</span><span class="tag">競速</span></p>
+            <p class="party-game-blurb">隊友輪流駕駛同一枚火箭，閃過隕石、撿起燃料，把接力棒交給下一個人。三關內先抵達月球的隊伍勝出。</p>
+            <a class="pill pill-sm pill-red" href="#play"><i class="ph-fill ph-play"></i><span data-roll>開始玩</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="party-dots"><i data-step="0"></i><i data-step="1"></i><i data-step="2"></i></div>
+  </div>
+</section>
+
+<!-- ============ BRAND ============ -->
+<section class="sec sec-brand">
+  <div class="brand-pin">
+    <div class="brand-copy">
+      <h2 class="brand-title" data-reveal>快樂，<br>會傳染</h2>
+      <p class="brand-body">一個人開啟派對，一群人加入歡樂，就像我們的小毛球
+讓快樂從這個螢幕，傳到下一個螢幕</p>
+    </div>
+    <canvas class="brand-stage" aria-label="五隻吉祥物毛球"></canvas>
+    <span class="brand-tip"></span>
+  </div>
+</section>
+
+<!-- ============ DEVELOPERS ============ -->
+<section class="sec sec-dev" id="developers">
+  <div class="dev-pin">
+    <header class="dev-head">
+      <h2 class="sec-title" data-reveal>讓你的遊戲，接上派對</h2>
+      <p class="sec-lead">專注打造好玩的遊戲，房間、連線與介面整合交給 Blobo，讓你的作品輕鬆加入派對</p>
+    </header>
+    <ol class="dev-rail">
+      <li class="dev-stop" data-tone="red"><span class="dev-node"></span><i class="ph-fill ph-users-three"></i><h3>派對房間</h3><p>建立房間、代碼加入，整隊進出遊戲</p></li>
+      <li class="dev-stop" data-tone="yellow"><span class="dev-node"></span><i class="ph-fill ph-plugs-connected"></i><h3>多人連線</h3><p>整合玩家連線與遊戲狀態</p></li>
+      <li class="dev-stop" data-tone="blue"><span class="dev-node"></span><i class="ph-fill ph-squares-four"></i><h3>共用介面</h3><p>選角、設定、說明，統一操作體驗</p></li>
+      <li class="dev-stop" data-tone="purple"><span class="dev-node"></span><i class="ph-fill ph-translate"></i><h3>多語系</h3><p>繁中、簡中、英文與日文，配合玩家切換</p></li>
+      <li class="dev-stop" data-tone="green"><span class="dev-node"></span><i class="ph-fill ph-terminal-window"></i><h3>開發範本</h3><p>標準化範本，加速遊戲接入</p></li>
+    </ol>
+    <div class="dev-close">
+      <div class="dev-open">
+        <h3><i class="ph-fill ph-sparkle"></i> 好玩，不設限</h3>
+        <p>不論你用什麼技術、什麼工具做遊戲，我們都歡迎。比起怎麼做，我們更在意好不好玩。</p>
+      </div>
+      <div class="dev-cta">
+        <h3>讓你的作品加入 Blobo</h3>
+        <p>分享你的遊戲，我們會與你討論合作及串接方式</p>
+        <a class="pill pill-light" href="#contact"><i class="ph-fill ph-paper-plane-tilt"></i><span data-roll>洽談上架</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<section class="closing">
+  <div class="closing-crowd">
+    <span class="avatar" data-blob="red"></span><span class="avatar" data-blob="yellow"></span><span class="avatar" data-blob="blue"></span><span class="avatar" data-blob="purple"></span>
+    <span class="closing-you">+</span>
+  </div>
+  <h2 class="sec-title" data-reveal>大家都到了，就差你</h2>
+  <div class="closing-actions">
+    <a class="pill pill-red" href="#play" data-roll>建立派對</a>
+    <div class="join" data-open="false">
+      <button type="button" class="join-face" data-roll>輸入派對代碼</button>
+      <form class="join-field">
+        <input class="join-input" aria-label="輸入派對代碼" maxlength="4" autocomplete="off" spellcheck="false">
+        <span class="join-cells"><span class="join-cell"></span><span class="join-cell"></span><span class="join-cell"></span><span class="join-cell"></span></span>
+        <button type="submit" class="join-go" aria-label="加入派對" disabled><i class="ph-fill ph-arrow-right"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <a class="site-logo" href="#">Blobo<span class="logo-dot"></span></a>
+    <nav class="footer-cols">
+      <div class="footer-col"><h3>關於 Blobo</h3><a href="#games" data-roll>探索遊戲</a></div>
+      <div class="footer-col"><h3>支援</h3><a href="#report" data-roll>問題回報</a><a href="#contact" data-roll>合作聯絡</a><a href="#privacy" data-roll>隱私權政策</a></div>
+    </nav>
+  </div>
+  <p class="footer-word">Play together</p>
+  <div class="footer-bottom">
+    <span class="footer-crowd"><span class="avatar" data-blob="red"></span><span class="avatar" data-blob="yellow"></span><span class="avatar" data-blob="blue"></span><span class="avatar" data-blob="purple"></span><span class="avatar" data-blob="green"></span></span>
+    <span class="footer-meta">© <span id="year"></span> Blobo</span>
+  </div>
+</footer>
+
+<!-- mobile menu -->
+<div class="mobile-menu" hidden>
+  <button type="button" class="mobile-close" aria-label="關閉選單"><i class="ph-fill ph-x"></i></button>
+  <a href="#games">探索遊戲</a><a href="#contact">合作聯絡</a><a href="#report">問題回報</a><a href="#privacy">隱私權政策</a>
+  <a class="pill pill-light" href="#play">開始玩</a>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
